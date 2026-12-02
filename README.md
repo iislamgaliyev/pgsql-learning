@@ -49,7 +49,13 @@ Vitest covers curriculum data, progress, and actual PostgreSQL execution. Playwr
 
 ## Deploy
 
-Upload the contents of `dist/` to a static HTTP(S) host such as GitHub Pages. Serve WebAssembly files with the `application/wasm` MIME type. Vite emits relative asset URLs and React Router uses hash routes, so the same output works at the site root or under a repository path. Serve the directory over HTTP for local preview.
+This repository is configured for the GitHub Pages project path `/pgsql-learning/`. React Router uses hash URLs, so lesson links such as `#/lesson/relational-tables` work on static hosting.
+
+1. In the GitHub repository, open **Settings → Pages** and select **GitHub Actions** as the source.
+2. Push or merge the workflow into `main`. On each push, **Deploy to GitHub Pages** installs dependencies, runs the test suite, and publishes the compiled `dist/` folder. You can also run the workflow manually from **Actions** on `main`.
+3. Open the link in the successful deployment and run a query in the playground to verify PostgreSQL starts.
+
+[GitHub Pages publishing settings](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 
 ## SQL and progress
 

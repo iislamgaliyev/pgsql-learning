@@ -194,6 +194,7 @@
   "Reconcile detail to a daily result, then choose the right window and treatment of ties.": "Xabarlarni kundalik natija bilan yarashtiring, so‘ngra to‘g‘ri oyna va bog‘liqlarni davolashni tanlang.",
   "Load a price feed that can arrive twice or out of order and prove that each product retains its latest revision.": "Ikki marta yoki buyurtma bo‘lmagan narxlarni yuklang va har bir mahsulot o‘zining so‘nggi qayta ko‘rib chiqilishini saqlab qolishini isbotlang.",
   "Load an out-of-order price feed": "Buyurtma berishdan tashqari narxlarni yuklang.",
+  "Establish a source contract": "Manba ma’lumotlari qoidalarini belgilash",
   "Pin the source grain, typed key, null policy and extraction boundaries.": "Manba donini, yozilgan kalitni, nol siyosatni va ekstraksiya chegaralarini yoping.",
   "Reconcile a batch": "Bir partiyani yarashtiring.",
   "Detect unmatched IDs, duplicate keys and competing revisions before publishing rows.": "Satlarni chop etishdan oldin mos kelmaydigan identifikatorlar, takrorlash kalitlari va raqobatbardosh tahrirlarni aniqlang.",
